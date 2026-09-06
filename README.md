@@ -5,6 +5,8 @@
 - 🔭 I’m currently working on Cloud Security Posture Management
 - 🌱 I’m currently learning Kubernetes and Service Mesh
 - 👯 I’m looking to collaborate on OSS Projects
+  - https://github.com/grafana/beyla
+  - https://github.com/prometheus-community/helm-charts
 - 💬 Ask me about anything
 - 📫 How to reach me:
   - ✉️ [Mail](mailto:github@filippobuletto.info)
