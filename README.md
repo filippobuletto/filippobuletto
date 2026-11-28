@@ -9,6 +9,15 @@
     - [java-toolkit](https://github.com/filippobuletto/java-toolkit): skills and a code simplifier agent for Java projects
     - [kubectl-guard](https://github.com/filippobuletto/kubectl-Guard-for-Claude-Code): an allowlist hook that keeps an AI agent's kubectl and helm use read-only unless you confirm
     - [toon-mcp-squeeze](https://github.com/filippobuletto/toon-mcp-squeeze): re-encodes MCP tool JSON output as TOON to cut tokens
+
+    Add the marketplace in Claude Code, then install any plugin from it:
+
+    ```text
+    /plugin marketplace add filippobuletto/claude-plugins
+    /plugin install kubectl-guard@filippobuletto
+    ```
+
+- 🤖 I use LLM tools daily, but I don't call them intelligence: [here's where I stand](https://blog.filippobuletto.info/ai-llms/)
 - 🌱 I’m currently learning Kubernetes and Service Mesh
 - 👯 Recent OSS contributions:
   - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts): secret-based auth for kube-prometheus-stack control-plane ServiceMonitors
